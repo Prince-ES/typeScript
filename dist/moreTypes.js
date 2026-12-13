@@ -27,7 +27,7 @@ newValue = 32;
 if (typeof newValue === 'string') {
     newValue.toUpperCase(); //now this will work.
 }
-String(newValue).toUpperCase(); //this will also work since we're forcefully asserting that newValue is a string. but if we do newValue = 32; and then do (newValue as string).toUpperCase(); it'll throw error since 32 is not a string. therefore we must check the type before using it.//update- this won't work because we're just asserting, not doing type conversion and assertion is supposed to be true. the value stored in newValue is a number so this assertion is false. we still get the suggestions as string but the methods just won't work. to use string method, we must do type conversion like String(newValue)
+newValue.toUpperCase(); //this will also work since we're forcefully asserting that newValue is a string. but if we do newValue = 32; and then do (newValue as string).toUpperCase(); it'll throw error since 32 is not a string. therefore we must check the type before using it.//update- this won't work because we're just asserting, not doing type conversion and assertion is supposed to be true. the value stored in newValue is a number so this assertion is false. we still get the suggestions as string but the methods just won't work. to use string method, we must do type conversion like String(newValue)
 function roleBasedRedirection(role) {
     if (role === "admin") {
         console.log("redirecting to admin panel");
@@ -42,4 +42,7 @@ function roleBasedRedirection(role) {
 }
 // roleBasedRedirection("lol");
 console.log(String(32).length);
+function neverReturn() {
+    throw new Error("this function never returns");
+}
 //# sourceMappingURL=moreTypes.js.map
