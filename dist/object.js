@@ -37,6 +37,22 @@ let test = {
 };
 test.name = "princemaurya";
 console.log(test);
+//Partial keyword
 const updateChai = (updates) => {
+    console.log("updating chai with ", updates);
+};
+updateChai({ name: "water", price: 20, isHot: true });
+//Required keyword
+const placeOrder = (order) => {
+    console.log(order);
+};
+placeOrder({ name: "prince", quantity: 1 }); //all the properties must be passed.
+const chaiInfo = {
+    name: "masala chai",
+    price: 20,
+};
+const op = {
+    name: "prince",
+    isHot: true
 };
 //# sourceMappingURL=object.js.map
