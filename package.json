@@ -5,7 +5,7 @@
   "main": "index.js",
   "scripts": {
     "start": "node dist/moreTypes.js",
-    "dev" : "npx tsc && node dist/arrayEnum.js"
+    "dev" : "npx tsc && node dist/oops.js"
   },
   "repository": {
     "type": "git",
