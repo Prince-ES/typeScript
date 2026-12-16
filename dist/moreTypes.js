@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 //type assertion failure:-
 let response = '42'; //any disables type checking ofr this variable. meaning we can assign it to a variable that doesn't has type string. below is the example.
 let numericLength = response; //here tsc knows that response is a string but on using '.'(dot), we won't get method suggestions of string. this is assertion(confiden/claim that something is true) failure;
@@ -45,4 +43,5 @@ console.log(String(32).length);
 function neverReturn() {
     throw new Error("this function never returns");
 }
+export {};
 //# sourceMappingURL=moreTypes.js.map

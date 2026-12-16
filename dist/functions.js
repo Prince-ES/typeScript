@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 function makeChai(type, cups) {
     console.log(`Making ${cups} cups of ${type}`);
 }
@@ -22,4 +20,5 @@ function orderchaiNew(type = "masala") {
 }
 function createChai(order) {
 }
+export {};
 //# sourceMappingURL=functions.js.map

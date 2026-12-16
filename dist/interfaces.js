@@ -1,6 +1,4 @@
-"use strict";
 // type alisases
-Object.defineProperty(exports, "__esModule", { value: true });
 function makeChai(order) {
     console.log(order);
 }
@@ -25,5 +23,6 @@ let cfg = {
     appname: "lol",
     version: 1.0,
 };
+export {};
 // cfg.appname = "op";//now we'll get warning that appname is readonly and can't be modified.
 //# sourceMappingURL=interfaces.js.map

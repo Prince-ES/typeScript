@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 //type narrowing
 function getChar(kind) {
     if (typeof kind === 'string') {
@@ -54,4 +52,5 @@ function serveOrder(item) {
     }
     return `serving ${item}`;
 }
+export {};
 //# sourceMappingURL=typeNarrowing.js.map

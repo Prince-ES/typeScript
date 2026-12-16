@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 class Chai {
     flavour;
     price;
@@ -44,6 +42,7 @@ class Cup {
 }
 let op = new Cup(20);
 console.log(op.isUpdated());
+//getters and setters are special methods that allow us to access and modify properties as if they were normal variables. 
 class ModernChai {
     _sugar = 2; //just naming convention with private vairblae to start with undrescore.
     get sugar() {
@@ -56,5 +55,41 @@ class ModernChai {
     }
 }
 const c = new ModernChai;
-console.log(typeof c.sugar);
+console.log(c.sugar); //here we're invoking the getter automatically
+//to run the setter function we dO:-
+c.sugar = 4; // this's the format to call settter funciton.
+class Ekchai {
+    flavour;
+    static shopName = "chaishop";
+    constructor(flavour) {
+        this.flavour = flavour;
+    }
+}
+console.log(Ekchai.shopName); //static variables are accessible through class not objects.
+//abstract class is a blurprint that you cannot use directly to create objects, it's meant to be inherited by other classes.
+class Drink {
+}
+class MyChai extends Drink {
+    make() {
+        console.log("lol");
+        return;
+    }
+}
+//composition
+class Heater {
+    heat() {
+    }
+}
+class chaiMaker {
+    heater;
+    // heater:Heater;
+    constructor(heater) {
+        // this.heater = heater;
+        this.heater = heater;
+    }
+    make() {
+        this.heater.heat;
+    }
+}
+export {};
 //# sourceMappingURL=oops.js.map

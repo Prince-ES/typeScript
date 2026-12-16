@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 const chaiFlavours = ["masala", "ginger"]; //can only have string type elements.
 const chaiPrice = [10, 20];
 const chaiRatings = [4.5, 5.0]; //both this and the above have same functionalities, just idfferent declarations. this oneis called generic array syntax.
@@ -59,4 +57,5 @@ var sugars;
 })(sugars || (sugars = {}));
 const s = sugars.HIGH;
 let t = ["chai", 20];
+export {};
 //# sourceMappingURL=arrayEnum.js.map

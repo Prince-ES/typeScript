@@ -1,5 +1,3 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
 //type inference - automatic identification of variable type by the compiler.
 let drink = "water";
 drink = "juice";
@@ -7,5 +5,6 @@ drink = "juice";
 //type annotations
 let eat = "rice";
 eat = "beans";
+export {};
 //eat = 42;//error  
 //# sourceMappingURL=typeInTs.js.map
