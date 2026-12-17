@@ -1,4 +1,4 @@
-import axios, { AxiosResponse } from 'axios'; //AxiosResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
+import axios, {} from 'axios'; //AxiosResponse' is a type and must be imported using a type-only import when 'verbatimModuleSyntax' is enabled.
 async function fetchData() {
     try {
         const response = await axios.get('https://jsonplaceholder.typicode.com/posts/1'); //how this generic type is working? axios responds with an object like this: AxiosResponse is a generic type where we send the type and it works internally something like this: interface AxiosResponse<T = any> {

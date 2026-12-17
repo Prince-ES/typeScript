@@ -1,1 +1,1 @@
-{"version":3,"file":"fetch.js","sourceRoot":"","sources":["../src/fetch.ts"],"names":[],"mappings":""}
+{"version":3,"file":"fetch.js","sourceRoot":"","sources":["../src/fetch.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,MAAM,OAAO,CAAC;AAS1B,MAAM,SAAS,GAAG,KAAK,IAAG,EAAE;IACxB,IAAG,CAAC;QACA,MAAM,QAAQ,GAAG,MAAM,KAAK,CAAC,8CAA8C,CAAC,CAAC;QAC7E,IAAG,CAAC,QAAQ,CAAC,EAAE,EAAC,CAAC;YACb,MAAM,IAAI,KAAK,CAAC,eAAe,QAAQ,CAAC,MAAM,EAAE,CAAC,CAAA;QACrD,CAAC;QACD,MAAM,IAAI,GAAS,MAAM,QAAQ,CAAC,IAAI,EAAE,CAAC;IAC7C,CAAC;IAAA,OAAM,KAAK,EAAC,CAAC;IAEd,CAAC;AACL,CAAC,CAAA"}

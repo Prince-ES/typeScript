@@ -40,5 +40,6 @@
     "noUncheckedSideEffectImports": true,
     "moduleDetection": "force",
     "skipLibCheck": true,
-  }
+  },
+  "include": ["src"]//without specifying, by default ts uses a pattern like **/*. that means it can pick up .ts /.tsx files from nested folders as well
 }
